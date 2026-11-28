@@ -84,18 +84,18 @@ Russian · English · German · French · Italian · Spanish
 
 ## Screenshots and Demo
 
-<table>
+<table width="100%">
   <tr>
-    <th>Weight</th>
-    <th>Food</th>
-    <th>Steps</th>
-    <th>Goal</th>
+    <th width="25%" align="center">Weight</th>
+    <th width="25%" align="center">Food</th>
+    <th width="25%" align="center">Steps</th>
+    <th width="25%" align="center">Goal</th>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots_%26_videos/BeFit-Weight-Garden.png" width="220" alt="Be Fit — Weight screen with the Garden background"></td>
-    <td align="center"><img src="screenshots_%26_videos/BeFit-Food-Baroque.png" width="220" alt="Be Fit — Food screen with the Baroque background"></td>
-    <td align="center"><img src="screenshots_%26_videos/BeFit-Steps-Baroque.png" width="220" alt="Be Fit — Steps screen with the Baroque background"></td>
-    <td align="center"><img src="screenshots_%26_videos/BeFit-Goal-Garden.png" width="220" alt="Be Fit — Goal screen with the Garden background"></td>
+    <td width="25%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Weight-Garden.png" width="180" height="400" alt="Be Fit — Weight screen with the Garden background"></td>
+    <td width="25%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Food-Baroque.png" width="180" height="400" alt="Be Fit — Food screen with the Baroque background"></td>
+    <td width="25%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Steps-Baroque.png" width="180" height="400" alt="Be Fit — Steps screen with the Baroque background"></td>
+    <td width="25%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Goal-Garden.png" width="180" height="400" alt="Be Fit — Goal screen with the Garden background"></td>
   </tr>
   <tr>
     <td align="center" valign="top"><sub>Jacob&nbsp;Melchior&nbsp;van&nbsp;Herck<br><a href="https://www.sammlung.pinakothek.de/en/artwork/2mxqBy7L8b">Flowers&nbsp;in&nbsp;a&nbsp;Vase&nbsp;with&nbsp;Handles</a></sub></td>
@@ -109,7 +109,7 @@ Russian · English · German · French · Italian · Spanish
 
 <div align="center">
 
-https://github.com/user-attachments/assets/c4916805-9a3c-45e6-bd66-50f055d7ae3e
+https://github.com/user-attachments/assets/5e298a56-ce0b-4ce6-a22c-aae54295c33c
 
 </div>
 

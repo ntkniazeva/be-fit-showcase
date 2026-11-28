@@ -12,9 +12,9 @@ Be Fit helps you track weight changes, log meals, and record your daily walking 
 
     Tap the arrow next to the weight on the **Goal** screen to see your actual average weekly weight change since your first measurement:
 
-    $$
+    ```math
     \text{Weekly weight change (kg/week)} = \frac{W_{\text{latest}} - W_{\text{first}}}{\text{Days between measurements}} \times 7
-    $$
+    ```
 
     Here, $W_{\text{latest}}$ and $W_{\text{first}}$ are your latest and first recorded weights in kilograms. A negative value indicates weight loss; a positive value indicates weight gain.
 
@@ -22,25 +22,25 @@ Be Fit helps you track weight changes, log meals, and record your daily walking 
 
     Be Fit estimates the calories burned by walking from your step count, height, and weight:
 
-    $$
+    ```math
     \text{Step length (cm)} = \text{Height (cm)} \times 0.413
-    $$
+    ```
 
-    $$
+    ```math
     \text{Distance (km)} = \frac{\text{Steps} \times \text{Height (cm)} \times 0.413}{100{,}000}
-    $$
+    ```
 
-    $$
+    ```math
     \text{Walking calories (kcal)} = \text{Distance (km)} \times \text{Weight (kg)} \times 0.5
-    $$
+    ```
 
     Calories burned by walking automatically increase your daily calorie allowance in **Food**.
 
 3. **Food.** Keep a meal diary and track the calories you consume and how many calories remain for the day:
 
-    $$
+    ```math
     \text{Remaining calories} = \text{Daily target} + \text{Walking calories} - \text{Calories eaten}
-    $$
+    ```
 
     Enter meals manually or use the optional AI input. AI input connects through your own ChatGPT account, requires an internet connection, and counts toward your Work/Codex usage limits.
 
@@ -103,14 +103,14 @@ Russian · English · German · French · Italian · Spanish
 ### Video Demo
 
 <p align="center">
-  <a href="https://github.com/ntkniazeva/be-fit-showcase/blob/main/screenshots_%26_videos/Be_Fit_demo_video.mp4">
+  <a href="https://github.com/ntkniazeva/be-fit-showcase/raw/refs/heads/main/screenshots_%26_videos/Be_Fit_demo_video.mp4">
     <img src="screenshots_%26_videos/BeFit-Weight-Garden.png" width="300" alt="Watch the Be Fit demo — Garden cover">
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/ntkniazeva/be-fit-showcase/blob/main/screenshots_%26_videos/Be_Fit_demo_video.mp4"><strong>▶ Watch the demo</strong></a>
+  <a href="https://github.com/ntkniazeva/be-fit-showcase/raw/refs/heads/main/screenshots_%26_videos/Be_Fit_demo_video.mp4"><strong>▶ Open or download the demo</strong></a>
   <br>
-  Click the Garden cover or the link above to open the video file on GitHub.
+  Click the Garden cover or the link above to open or download the MP4.
   <br>
   <a href="https://github.com/ntkniazeva/be-fit-showcase/raw/refs/heads/main/screenshots_%26_videos/Be_Fit_demo_video.mp4">Download the MP4 · 47 MB</a>
 </p>

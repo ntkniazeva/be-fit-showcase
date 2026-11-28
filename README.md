@@ -100,8 +100,8 @@ Russian · English · German · French · Italian · Spanish
     <th width="50%" align="center">Food</th>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Weight-Garden.png" width="180" height="400" alt="Be Fit — Weight screen"></td>
-    <td width="50%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Food-Baroque.png" width="180" height="400" alt="Be Fit — Food screen"></td>
+    <td width="50%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Weight-Garden.png" width="130" height="289" alt="Be Fit — Weight screen"></td>
+    <td width="50%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Food-Baroque.png" width="130" height="289" alt="Be Fit — Food screen"></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top"><sub>Jacob Melchior van Herck<br><a href="https://www.sammlung.pinakothek.de/en/artwork/2mxqBy7L8b">Flowers in a Vase with Handles</a></sub></td>
@@ -112,8 +112,8 @@ Russian · English · German · French · Italian · Spanish
     <th width="50%" align="center">Goal</th>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Steps-Baroque.png" width="180" height="400" alt="Be Fit — Steps screen"></td>
-    <td width="50%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Goal-Garden.png" width="180" height="400" alt="Be Fit — Goal screen"></td>
+    <td width="50%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Steps-Baroque.png" width="130" height="289" alt="Be Fit — Steps screen"></td>
+    <td width="50%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Goal-Garden.png" width="130" height="289" alt="Be Fit — Goal screen"></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top"><sub>Peter Paul Rubens<br><a href="https://www.sammlung.pinakothek.de/en/artwork/ma4dqj6xrO">St Christopher</a></sub></td>

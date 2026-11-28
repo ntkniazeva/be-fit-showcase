@@ -65,6 +65,8 @@ Russian · English · German · French · Italian · Spanish
     <td align="center" valign="top">Peter Paul Rubens<br><a href="https://www.sammlung.pinakothek.de/en/artwork/ma4dqj6xrO"><em>St Christopher</em></a></td>
     <td align="center" valign="top">Daniel Seghers<br><a href="https://www.sammlung.pinakothek.de/en/artwork/y7GE6904PV"><em>Holy Family with Floral Wreath</em></a></td>
   </tr>
+</table>
+
 <td>
   <a href="ССЫЛКА_НА_ВИДЕО">
     <img src="screenshots_&amp;_videos/BeFit-Weight-Garden.png"
@@ -72,7 +74,6 @@ Russian · English · German · French · Italian · Spanish
          alt="Be Fit — Watch demo">
   </a>
 </td>
-</table>
 
 ### Artwork credits
 

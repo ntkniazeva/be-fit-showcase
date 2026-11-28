@@ -15,6 +15,18 @@ Be Fit helps you track weight changes, log meals, and keep a record of your dail
 - **Goal.** Set a target weight and date, calculate calorie allowance per day, plan weight change per week, and see your actual average weekly change.
 - **Backup.** Export your diary to a file and restore it later.
 
+## How It Works
+
+1. **Set your goal.** In **Goal**, enter your weight, height, age, sex, and activity level, then choose your target weight and date. Tap **Calculate** and **Save** to set your daily calorie target and planned weekly weight change.
+
+2. **Enable automatic steps.** In **Steps**, tap **Sensor** and allow access to **Physical activity** when prompted. The app then counts steps automatically using your phone's step sensor. You can also grant access through **Android Settings → Apps → Be Fit → Permissions → Physical activity → Allow**. Menu names may vary by phone; this permission is required on Android 10 and later. Step counts can also be entered manually.
+
+3. **See how walking affects your food budget.** Be Fit estimates calories burned by walking from your step count, weight, and height. These calories increase your daily allowance in **Food**, while logged meals reduce the calories remaining:
+
+   **Remaining calories = daily calorie target + estimated walking calories − calories eaten.**
+
+4. **Compare your progress with your plan.** Log measurements in **Weight**. A separate goal line shows the planned path to your target weight and date, so you can compare your measurements with it. In **Goal**, tap the arrow beside the planned weekly change to see **Actual change**: your average weekly weight change since the first measurement, once enough history is available.
+
 ## Four Art Themes
 
 | Theme | Character | Artists |

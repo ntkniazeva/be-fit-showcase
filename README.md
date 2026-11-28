@@ -8,48 +8,56 @@ Be Fit helps you track weight changes, log meals, and record your daily walking 
 
 ## Features and How They Work
 
-1. **Goal.** Enter your weight, height, age, sex, and activity level, then choose your target weight and date. Tap **Calculate**, then **Save**, to set your daily calorie target and planned weekly weight change.
+### Goals
 
-    Tap the arrow next to the weight on the **Goal** screen to see your actual average weekly weight change since your first measurement:
+Enter your weight, height, age, sex, and activity level, then choose your target weight and date. Tap **Calculate**, then **Save**, to set your daily calorie target and planned weekly weight change.
 
-    <p align="center">
-    <strong>Average weekly weight change (kg/week)</strong><br>
-    (Latest weight − First weight) × 7 ÷ Days between measurements
-    </p>
+Tap the arrow next to the weight on the **Goal** screen to see your actual average weekly weight change since your first measurement:
 
-    Use your first and latest recorded weights in kilograms and the number of days between those measurements. A negative value indicates weight loss; a positive value indicates weight gain.
+<p align="center">
+<strong>Average weekly weight change (kg/week)</strong><br>
+(Latest weight − First weight) × 7 ÷ Days between measurements
+</p>
 
-2. **Steps.** Tap **Sensor** and grant Be Fit permission to access **Physical activity**. You can also enable this permission in your phone's settings: **Settings → Apps → Be Fit → Permissions → Physical activity → Allow**. The app then counts steps automatically using your phone's step sensor. You can also enter step counts manually.
+Use your first and latest recorded weights in kilograms and the number of days between those measurements. A negative value indicates weight loss; a positive value indicates weight gain.
 
-    Be Fit estimates the calories burned by walking from your step count, height, and weight:
+### Weight
 
-    <p align="center">
-    <strong>Estimated step length (cm)</strong><br>
-    Height (cm) × 0.413
-    </p>
+Log your weight, review previous measurements, and follow your progress toward your goal on the chart.
 
-    <p align="center">
-    <strong>Estimated distance (km)</strong><br>
-    Steps × Height (cm) × 0.413 ÷ 100,000
-    </p>
+### Steps
 
-    <p align="center">
-    <strong>Estimated walking calories (kcal)</strong><br>
-    Distance (km) × Weight (kg) × 0.5
-    </p>
+Tap **Sensor** and grant Be Fit permission to access **Physical activity**. You can also enable this permission in your phone's settings: **Settings → Apps → Be Fit → Permissions → Physical activity → Allow**. The app then counts steps automatically using your phone's step sensor. You can also enter step counts manually.
 
-    Calories burned by walking automatically increase your daily calorie allowance in **Food**.
+Be Fit estimates the calories burned by walking from your step count, height, and weight:
 
-3. **Food.** Keep a meal diary and track the calories you consume and how many calories remain for the day:
+<p align="center">
+<strong>Estimated step length (cm)</strong><br>
+Height (cm) × 0.413
+</p>
 
-    <p align="center">
-    <strong>Remaining calories</strong><br>
-    Daily target + Walking calories − Calories eaten
-    </p>
+<p align="center">
+<strong>Estimated distance (km)</strong><br>
+Steps × Height (cm) × 0.413 ÷ 100,000
+</p>
 
-    Enter meals manually or use the optional AI input. AI input connects through your own ChatGPT account, requires an internet connection, and counts toward your Work/Codex usage limits.
+<p align="center">
+<strong>Estimated walking calories (kcal)</strong><br>
+Distance (km) × Weight (kg) × 0.5
+</p>
 
-4. **Weight.** Log your weight, review previous measurements, and follow your progress toward your goal on the chart.
+Calories burned by walking automatically increase your daily calorie allowance in **Food**.
+
+### Food
+
+Keep a meal diary and track the calories you consume and how many calories remain for the day:
+
+<p align="center">
+<strong>Remaining calories</strong><br>
+Daily target + Walking calories − Calories eaten
+</p>
+
+Enter meals manually or use the optional AI input. AI input connects through your own ChatGPT account, requires an internet connection, and counts toward your Work/Codex usage limits.
 
 ## Four Art Themes
 

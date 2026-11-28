@@ -4,41 +4,74 @@
 
 An Android diary for tracking weight, steps, and calorie intake, with an interface inspired by the Flemish art collection of the Alte Pinakothek in Munich.
 
-Be Fit helps you track weight changes, log meals, and keep a record of your daily walking. Flemish paintings from the Bayerische Staatsgemäldesammlungen collection form the backgrounds, while translucent panels keep the artwork visible. Each theme can be adjusted to suit your preferences.
+Be Fit helps you track weight changes, log meals, and record your daily walking activity. Paintings from the Bayerische Staatsgemäldesammlungen collection provide the backgrounds, while translucent panels keep the artwork visible. Each theme can be adjusted to suit your preferences.
 
 ## Features and How They Work
 
-1. **Goal.** Enter your weight, height, age, sex, and activity level, then choose your target weight and date. Tap **Calculate** and **Save** to set your daily calorie target and planned weekly weight change. Track your weekly average weight change clicking on the arrow next to weight with the following formula:
+1. **Goal.** Enter your weight, height, age, sex, and activity level, then choose your target weight and date. Tap **Calculate**, then **Save**, to set your daily calorie target and planned weekly weight change.
 
-  **Average weekly weight change (kg/week) = (Latest recorded weight − First recorded weight) / Days between those measurements × 7**
+    Tap the arrow next to the weight on the **Goal** screen to see your actual average weekly weight change since your first measurement:
 
-2. **Steps.** Tap **Sensor** and allow access to **Physical activity** for Be Fit App. You can alsot grant access through **Settings → Apps → Be Fit → Permissions → Physical activity → Allow.** The app then counts steps automatically using your phone's step sensor. Step counts can also be entered manually.
+    $$
+    \text{Weekly weight change (kg/week)} = \frac{W_{\text{latest}} - W_{\text{first}}}{\text{Days between measurements}} \times 7
+    $$
 
-Be Fit estimates calories burned by walking from your step count, weight, and height using the following formulas:
+    Here, $W_{\text{latest}}$ and $W_{\text{first}}$ are your latest and first recorded weights in kilograms. A negative value indicates weight loss; a positive value indicates weight gain.
 
-  **Estimated step length (cm) = Height (cm) × 0.413**
-  **Estimated distance (km) = Steps × Height (cm) × 0.413 ÷ 100,000**
-  **Estimated walking calories (kcal) = Distance (km) × Weight (kg) × 0.5**
+2. **Steps.** Tap **Sensor** and grant Be Fit permission to access **Physical activity**. You can also enable this permission in your phone's settings: **Settings → Apps → Be Fit → Permissions → Physical activity → Allow**. The app then counts steps automatically using your phone's step sensor. You can also enter step counts manually.
 
-Burned calories automatically increase your daily allowance in **Food**.
-AI input is optional, connects through your own ChatGPT account, requires an internet connection, and spends your Work/Codex limits.
+    Be Fit estimates the calories burned by walking from your step count, height, and weight:
 
-3. **Food.** Keep a meal diary and track calories consumed and your remaining daily allowance estimated by formula:
+    $$
+    \text{Step length (cm)} = \text{Height (cm)} \times 0.413
+    $$
 
-   **Remaining calories = daily allowance + burned calories − calories eaten.**
+    $$
+    \text{Distance (km)} = \frac{\text{Steps} \times \text{Height (cm)} \times 0.413}{100{,}000}
+    $$
 
-4. **Weight** Log measurements daily, view your history, and follow a line toward your goal weight. 
+    $$
+    \text{Walking calories (kcal)} = \text{Distance (km)} \times \text{Weight (kg)} \times 0.5
+    $$
+
+    Calories burned by walking automatically increase your daily calorie allowance in **Food**.
+
+3. **Food.** Keep a meal diary and track the calories you consume and how many calories remain for the day:
+
+    $$
+    \text{Remaining calories} = \text{Daily target} + \text{Walking calories} - \text{Calories eaten}
+    $$
+
+    Enter meals manually or use the optional AI input. AI input connects through your own ChatGPT account, requires an internet connection, and counts toward your Work/Codex usage limits.
+
+4. **Weight.** Log your weight, review previous measurements, and follow your progress toward your goal on the chart.
 
 ## Four Art Themes
 
-|    Theme    |    Artists    |
-|    ---    |    ---    |
-|    Baroque    | Peter Paul Rubens, Jan Wildens    |
-|    Floral Atlas   | Jacob Melchior van Herck, Franz de Hamilton, Frans Snyders, Daniel Seghers    |
-|    Northern Light    | Pieter Bruegel the Elder, Jan Brueghel the Elder, Paul de Vos    |
-|    Flemish Everyday Life    | Adriaen Brouwer, Frans Snyders, David Teniers the Younger    |
+<table width="100%">
+  <tr>
+    <th align="left" width="260">Theme</th>
+    <th align="left" width="640">Artists</th>
+  </tr>
+  <tr>
+    <td valign="top">Baroque</td>
+    <td>Peter Paul Rubens, Jan Wildens</td>
+  </tr>
+  <tr>
+    <td valign="top">Floral Atlas</td>
+    <td>Jacob Melchior van Herck, Franz de Hamilton, Frans Snyders, Daniel Seghers</td>
+  </tr>
+  <tr>
+    <td valign="top">Northern Light</td>
+    <td>Pieter Bruegel the Elder, Jan Brueghel the Elder, Paul de Vos</td>
+  </tr>
+  <tr>
+    <td valign="top">Flemish Everyday Life</td>
+    <td>Adriaen Brouwer, Frans Snyders, David Teniers the Younger</td>
+  </tr>
+</table>
 
-Each of the four app screens has its own painting of a particular theme. In settings, adjust the background’s position and zoom to choose the framing you prefer. Translucent panels let the artwork remain part of the experience.
+Each theme gives the four app screens their own paintings. In **Settings**, adjust the background position and zoom to choose the framing you prefer. Translucent panels keep the artwork visible as you use the app.
 
 ## Languages
 
@@ -54,10 +87,10 @@ Russian · English · German · French · Italian · Spanish
     <th>Goal</th>
   </tr>
   <tr>
-    <td><img src="screenshots/BeFit-Weight-Garden.png" width="220" alt="Be Fit — Weight"></td>
-    <td><img src="screenshots/BeFit-Food-Baroque.png" width="220" alt="Be Fit — Food"></td>
-    <td><img src="screenshots/BeFit-Steps-Baroque.png" width="220" alt="Be Fit — Steps"></td>
-    <td><img src="screenshots/BeFit-Goal-Garden.png" width="220" alt="Be Fit — Goal"></td>
+    <td align="center"><img src="screenshots_%26_videos/BeFit-Weight-Garden.png" width="220" alt="Be Fit — Weight screen with the Garden background"></td>
+    <td align="center"><img src="screenshots_%26_videos/BeFit-Food-Baroque.png" width="220" alt="Be Fit — Food screen with the Baroque background"></td>
+    <td align="center"><img src="screenshots_%26_videos/BeFit-Steps-Baroque.png" width="220" alt="Be Fit — Steps screen with the Baroque background"></td>
+    <td align="center"><img src="screenshots_%26_videos/BeFit-Goal-Garden.png" width="220" alt="Be Fit — Goal screen with the Garden background"></td>
   </tr>
   <tr>
     <td align="center" valign="top">Jacob Melchior van Herck<br><a href="https://www.sammlung.pinakothek.de/en/artwork/2mxqBy7L8b"><em>Flowers in a Vase with Handles</em></a></td>
@@ -67,30 +100,35 @@ Russian · English · German · French · Italian · Spanish
   </tr>
 </table>
 
-<td>
-  <a href="ССЫЛКА_НА_ВИДЕО">
-    <img src="screenshots_&amp;_videos/BeFit-Weight-Garden.png"
-         width="220"
-         alt="Be Fit — Watch demo">
-  </a>
-</td>
+### Video Demo
 
-### Artwork credits
+<p align="center">
+  <a href="https://github.com/ntkniazeva/be-fit-showcase/blob/main/screenshots_%26_videos/Be_Fit_demo_video.mp4">
+    <img src="screenshots_%26_videos/BeFit-Weight-Garden.png" width="300" alt="Watch the Be Fit demo — Garden cover">
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/ntkniazeva/be-fit-showcase/blob/main/screenshots_%26_videos/Be_Fit_demo_video.mp4"><strong>▶ Watch the demo</strong></a>
+  <br>
+  Click the Garden cover or the link above to open the video file on GitHub.
+  <br>
+  <a href="https://github.com/ntkniazeva/be-fit-showcase/raw/refs/heads/main/screenshots_%26_videos/Be_Fit_demo_video.mp4">Download the MP4 · 47 MB</a>
+</p>
+
+### Artwork Credits
 
 Digital reproductions © [Bayerische Staatsgemäldesammlungen](https://www.sammlung.pinakothek.de/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-Backgrounds are scaled for display. Credits for all paintings used in the app are available in settings.
-
-<!-- Add the uploaded demo video's link here on its own line. -->
+Backgrounds are scaled for display. Credits for all paintings used in the app are available in **Settings**.
 
 ## Data and AI Connection
 
-Your diary is stored on your phone. Meal descriptions and attached photos are sent to the connected service when you press Send.
+Your diary is stored on your phone. Meal descriptions and attached photos are sent to the connected service when you tap **Send**.
 
 ## About the Project
 
 Be Fit is an independent project for Android 8.0 and later, currently under development.
 
-This repository is a public showcase for the app, with its description, screenshots, and demo video. The source code remains private. 
+This repository showcases the app through its description, screenshots, and demo video. The source code remains private.
 
-The last version of the app is available in Releases. Download, pass Google protect check and install on your phone. Install over the previous version when updating.
+The latest version is available in [Releases](https://github.com/ntkniazeva/be-fit-showcase/releases). Download the APK and follow the installation prompts on your phone. To update the app, install the new APK over the existing version.

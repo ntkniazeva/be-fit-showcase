@@ -124,12 +124,12 @@ Russian · English · German · French · Italian · Spanish
 ### Video Demo
 
 <p align="center">
-  <a href="https://youtube.com/shorts/XtZNzElhbpE">
+  <a href="https://www.youtube.com/watch?v=XtZNzElhbpE">
     <img src="screenshots_%26_videos/BeFit-Demo-Cover.jpg" width="260" alt="Watch the Be Fit demo on YouTube">
   </a>
 </p>
 
-[**▶ Watch on YouTube**](https://youtube.com/shorts/XtZNzElhbpE) · [Download MP4 · 8.7 MB](https://github.com/ntkniazeva/be-fit-showcase/raw/refs/heads/main/screenshots_%26_videos/Be%20Fit.mp4)
+[**▶ Watch on YouTube**](https://www.youtube.com/watch?v=XtZNzElhbpE) · [Download MP4 · 8.7 MB](https://github.com/ntkniazeva/be-fit-showcase/raw/refs/heads/main/screenshots_%26_videos/Be%20Fit.mp4)
 
 ### Artwork Credits
 

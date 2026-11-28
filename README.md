@@ -69,18 +69,18 @@ Russian · English · German · French · Italian · Spanish
 
 Digital reproductions © [Bayerische Staatsgemäldesammlungen](https://www.sammlung.pinakothek.de/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-Backgrounds are cropped and scaled for display, with interface elements overlaid. Credits for all paintings used in the app are available in its artwork and licences section.
+Backgrounds are scaled for display. Credits for all paintings used in the app are available in settings.
 
 <!-- Add the uploaded demo video's link here on its own line. -->
 
 ## Data and AI Connection
 
-Your diary is stored on your phone. Logging weight, meals, and steps does not require an AI connection; the core diary works offline.
+Your diary is stored on your phone. Logging weight, meals, and steps does not require an AI connection; the diary works offline.
 
-AI input is optional, connects through your own ChatGPT account, requires an internet connection, and spends your Work/Codex limits. Meal descriptions and attached photos are sent to the connected service when you press Send. A meal is added to your diary only when you save it.
+AI input is optional, connects through your own ChatGPT account, requires an internet connection, and spends your Work/Codex limits. Meal descriptions and attached photos are sent to the connected service when you press Send.
 
 ## About the Project
 
-Be Fit is an independent project for Android 8.0 and later, currently under active development.
+Be Fit is an independent project for Android 8.0 and later, currently under development.
 
 This repository is a public showcase for the app, with its description, screenshots, and demo video. The source code remains private.

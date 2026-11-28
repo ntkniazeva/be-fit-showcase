@@ -46,6 +46,10 @@ Steps × Height (cm) × 0.413 ÷ 100,000
 Distance (km) × Weight (kg) × 0.5
 </p>
 
+The factor **0.5 kcal per kg per km** is an approximate estimate of the **additional energy used for walking on level ground, above resting energy expenditure**. For example, a person weighing 70 kg walking 1 km would use about **35 active kcal** according to this estimate.
+
+This value can be derived from the horizontal component of the [ACSM walking equation](https://pmc.ncbi.nlm.nih.gov/articles/PMC7896743/): an oxygen cost of 0.1 mL per kg per metre, converted using approximately [5 kcal per litre of oxygen](https://sites.google.com/site/compendiumofphysicalactivities/help/unit-conversions), gives **0.5 kcal per kg per km**. Be Fit uses this fixed coefficient as a simplified estimate; it does not adjust for walking speed, incline, terrain, or carried loads.
+
 Calories burned by walking automatically increase your daily calorie allowance in **Food**.
 
 ### Food

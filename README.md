@@ -109,7 +109,7 @@ Russian · English · German · French · Italian · Spanish
 
 <div align="center">
 
-https://github.com/user-attachments/assets/c4916805-9a3c-45e6-bd66-50f055d7ae3e
+https://github.com/user-attachments/assets/c4916805-9a3c-45e6-bd66-50f055d7ae3e#t=0.6
 
 </div>
 

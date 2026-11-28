@@ -28,12 +28,12 @@ AI input is optional, connects through your own ChatGPT account, requires an int
 
 ## Four Art Themes
 
-| Theme | Artists |
-| --- | --- |
-| Baroque | Peter Paul Rubens, Jan Wildens |
-| Floral Atlas | Jacob Melchior van Herck, Franz de Hamilton, Frans Snyders, Daniel Seghers |
-| Northern Light | Pieter Bruegel the Elder, Jan Brueghel the Elder, Paul de Vos |
-| Flemish Everyday Life | Adriaen Brouwer, Frans Snyders, David Teniers the Younger |
+|    Theme    |    Artists    |
+|    ---    |    ---    |
+|    Baroque    | Peter Paul Rubens, Jan Wildens    |
+|    Floral Atlas   | Jacob Melchior van Herck, Franz de Hamilton, Frans Snyders, Daniel Seghers    |
+|    Northern Light    | Pieter Bruegel the Elder, Jan Brueghel the Elder, Paul de Vos    |
+|    Flemish Everyday Life    | Adriaen Brouwer, Frans Snyders, David Teniers the Younger    |
 
 Each of the four app screens has its own painting of a particular theme. In settings, adjust the background’s position and zoom to choose the framing you prefer. Translucent panels let the artwork remain part of the experience.
 
@@ -51,10 +51,10 @@ Russian · English · German · French · Italian · Spanish
     <th>Goal</th>
   </tr>
   <tr>
-    <td><img src="screenshots_&_videos/BeFit-Weight-Garden.png" width="220" alt="Be Fit — Weight"></td>
-    <td><img src="screenshots_&_videos/BeFit-Food-Baroque.png" width="220" alt="Be Fit — Food"></td>
-    <td><img src="screenshots_&_videos/BeFit-Steps-Baroque.png" width="220" alt="Be Fit — Steps"></td>
-    <td><img src="screenshots_&_videos/BeFit-Goal-Garden.png" width="220" alt="Be Fit — Goal"></td>
+    <td><img src="screenshots/BeFit-Weight-Garden.png" width="220" alt="Be Fit — Weight"></td>
+    <td><img src="screenshots/BeFit-Food-Baroque.png" width="220" alt="Be Fit — Food"></td>
+    <td><img src="screenshots/BeFit-Steps-Baroque.png" width="220" alt="Be Fit — Steps"></td>
+    <td><img src="screenshots/BeFit-Goal-Garden.png" width="220" alt="Be Fit — Goal"></td>
   </tr>
 <td>
   <a href="ССЫЛКА_НА_ВИДЕО">
@@ -87,4 +87,6 @@ Your diary is stored on your phone. Meal descriptions and attached photos are se
 
 Be Fit is an independent project for Android 8.0 and later, currently under development.
 
-This repository is a public showcase for the app, with its description, screenshots, and demo video. The source code remains private. The last version of the app is available in Releases. Download, pass Google protect check and install on your phone. Install over the previous version when updating.
+This repository is a public showcase for the app, with its description, screenshots, and demo video. The source code remains private. 
+
+The last version of the app is available in Releases. Download, pass Google protect check and install on your phone. Install over the previous version when updating.

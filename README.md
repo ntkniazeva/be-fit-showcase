@@ -123,15 +123,13 @@ Russian · English · German · French · Italian · Spanish
 
 ### Video Demo
 
-[**▶ Open or download the demo · MP4 · 8.7 MB**](https://github.com/ntkniazeva/be-fit-showcase/raw/refs/heads/main/screenshots_%26_videos/Be%20Fit.mp4)
+<p align="center">
+  <a href="https://youtube.com/shorts/XtZNzElhbpE">
+    <img src="screenshots_%26_videos/BeFit-Demo-Cover.jpg" width="260" alt="Watch the Be Fit demo on YouTube">
+  </a>
+</p>
 
-If the inline player is unavailable in your app, use the MP4 link above.
-
-<div align="center">
-
-https://github.com/user-attachments/assets/5e298a56-ce0b-4ce6-a22c-aae54295c33c
-
-</div>
+[**▶ Watch on YouTube**](https://youtube.com/shorts/XtZNzElhbpE) · [Download MP4 · 8.7 MB](https://github.com/ntkniazeva/be-fit-showcase/raw/refs/heads/main/screenshots_%26_videos/Be%20Fit.mp4)
 
 ### Artwork Credits
 

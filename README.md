@@ -12,35 +12,40 @@ Be Fit helps you track weight changes, log meals, and record your daily walking 
 
     Tap the arrow next to the weight on the **Goal** screen to see your actual average weekly weight change since your first measurement:
 
-    ```math
-    \text{Weekly weight change (kg/week)} = \frac{W_{\text{latest}} - W_{\text{first}}}{\text{Days between measurements}} \times 7
-    ```
+    <p align="center">
+    <strong>Average weekly weight change (kg/week)</strong><br>
+    (Latest weight − First weight) × 7 ÷ Days between measurements
+    </p>
 
-    Here, $W_{\text{latest}}$ and $W_{\text{first}}$ are your latest and first recorded weights in kilograms. A negative value indicates weight loss; a positive value indicates weight gain.
+    Use your first and latest recorded weights in kilograms and the number of days between those measurements. A negative value indicates weight loss; a positive value indicates weight gain.
 
 2. **Steps.** Tap **Sensor** and grant Be Fit permission to access **Physical activity**. You can also enable this permission in your phone's settings: **Settings → Apps → Be Fit → Permissions → Physical activity → Allow**. The app then counts steps automatically using your phone's step sensor. You can also enter step counts manually.
 
     Be Fit estimates the calories burned by walking from your step count, height, and weight:
 
-    ```math
-    \text{Step length (cm)} = \text{Height (cm)} \times 0.413
-    ```
+    <p align="center">
+    <strong>Estimated step length (cm)</strong><br>
+    Height (cm) × 0.413
+    </p>
 
-    ```math
-    \text{Distance (km)} = \frac{\text{Steps} \times \text{Height (cm)} \times 0.413}{100{,}000}
-    ```
+    <p align="center">
+    <strong>Estimated distance (km)</strong><br>
+    Steps × Height (cm) × 0.413 ÷ 100,000
+    </p>
 
-    ```math
-    \text{Walking calories (kcal)} = \text{Distance (km)} \times \text{Weight (kg)} \times 0.5
-    ```
+    <p align="center">
+    <strong>Estimated walking calories (kcal)</strong><br>
+    Distance (km) × Weight (kg) × 0.5
+    </p>
 
     Calories burned by walking automatically increase your daily calorie allowance in **Food**.
 
 3. **Food.** Keep a meal diary and track the calories you consume and how many calories remain for the day:
 
-    ```math
-    \text{Remaining calories} = \text{Daily target} + \text{Walking calories} - \text{Calories eaten}
-    ```
+    <p align="center">
+    <strong>Remaining calories</strong><br>
+    Daily target + Walking calories − Calories eaten
+    </p>
 
     Enter meals manually or use the optional AI input. AI input connects through your own ChatGPT account, requires an internet connection, and counts toward your Work/Codex usage limits.
 

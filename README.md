@@ -98,10 +98,10 @@ Russian · English · German · French · Italian · Spanish
     <td align="center"><img src="screenshots_%26_videos/BeFit-Goal-Garden.png" width="220" alt="Be Fit — Goal screen with the Garden background"></td>
   </tr>
   <tr>
-    <td align="center" valign="top">Jacob Melchior van Herck<br><a href="https://www.sammlung.pinakothek.de/en/artwork/2mxqBy7L8b"><em>Flowers in a Vase with Handles</em></a></td>
-    <td align="center" valign="top">Peter Paul Rubens<br><a href="https://www.sammlung.pinakothek.de/en/artwork/0vxon1v42V"><em>Two Satyrs</em></a></td>
-    <td align="center" valign="top">Peter Paul Rubens<br><a href="https://www.sammlung.pinakothek.de/en/artwork/ma4dqj6xrO"><em>St Christopher</em></a></td>
-    <td align="center" valign="top">Daniel Seghers<br><a href="https://www.sammlung.pinakothek.de/en/artwork/y7GE6904PV"><em>Holy Family with Floral Wreath</em></a></td>
+    <td align="center" valign="top"><sub>Jacob&nbsp;Melchior&nbsp;van&nbsp;Herck<br><a href="https://www.sammlung.pinakothek.de/en/artwork/2mxqBy7L8b">Flowers&nbsp;in&nbsp;a&nbsp;Vase&nbsp;with&nbsp;Handles</a></sub></td>
+    <td align="center" valign="top"><sub>Peter&nbsp;Paul&nbsp;Rubens<br><a href="https://www.sammlung.pinakothek.de/en/artwork/0vxon1v42V">Two&nbsp;Satyrs</a></sub></td>
+    <td align="center" valign="top"><sub>Peter&nbsp;Paul&nbsp;Rubens<br><a href="https://www.sammlung.pinakothek.de/en/artwork/ma4dqj6xrO">St&nbsp;Christopher</a></sub></td>
+    <td align="center" valign="top"><sub>Daniel&nbsp;Seghers<br><a href="https://www.sammlung.pinakothek.de/en/artwork/y7GE6904PV">Holy&nbsp;Family&nbsp;with&nbsp;Floral&nbsp;Wreath</a></sub></td>
   </tr>
 </table>
 
@@ -109,7 +109,7 @@ Russian · English · German · French · Italian · Spanish
 
 <div align="center">
 
-https://github.com/user-attachments/assets/c4916805-9a3c-45e6-bd66-50f055d7ae3e#t=0.6
+https://github.com/user-attachments/assets/c4916805-9a3c-45e6-bd66-50f055d7ae3e
 
 </div>
 

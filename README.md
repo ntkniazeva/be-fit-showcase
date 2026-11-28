@@ -107,18 +107,11 @@ Russian · English · German · French · Italian · Spanish
 
 ### Video Demo
 
-<p align="center">
-  <a href="https://github.com/ntkniazeva/be-fit-showcase/raw/refs/heads/main/screenshots_%26_videos/Be_Fit_demo_video.mp4">
-    <img src="screenshots_%26_videos/BeFit-Weight-Garden.png" width="300" alt="Watch the Be Fit demo — Garden cover">
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/ntkniazeva/be-fit-showcase/raw/refs/heads/main/screenshots_%26_videos/Be_Fit_demo_video.mp4"><strong>▶ Open or download the demo</strong></a>
-  <br>
-  Click the Garden cover or the link above to open or download the MP4.
-  <br>
-  <a href="https://github.com/ntkniazeva/be-fit-showcase/raw/refs/heads/main/screenshots_%26_videos/Be_Fit_demo_video.mp4">Download the MP4 · 47 MB</a>
-</p>
+<div align="center">
+
+https://github.com/user-attachments/assets/c4916805-9a3c-45e6-bd66-50f055d7ae3e
+
+</div>
 
 ### Artwork Credits
 

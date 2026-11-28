@@ -96,26 +96,36 @@ Russian · English · German · French · Italian · Spanish
 
 <table width="100%">
   <tr>
-    <th width="25%" align="center">Weight</th>
-    <th width="25%" align="center">Food</th>
-    <th width="25%" align="center">Steps</th>
-    <th width="25%" align="center">Goal</th>
+    <th width="50%" align="center">Weight</th>
+    <th width="50%" align="center">Food</th>
   </tr>
   <tr>
-    <td width="25%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Weight-Garden.png" width="180" height="400" alt="Be Fit — Weight screen with the Garden background"></td>
-    <td width="25%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Food-Baroque.png" width="180" height="400" alt="Be Fit — Food screen with the Baroque background"></td>
-    <td width="25%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Steps-Baroque.png" width="180" height="400" alt="Be Fit — Steps screen with the Baroque background"></td>
-    <td width="25%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Goal-Garden.png" width="180" height="400" alt="Be Fit — Goal screen with the Garden background"></td>
+    <td width="50%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Weight-Garden.png" width="180" height="400" alt="Be Fit — Weight screen"></td>
+    <td width="50%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Food-Baroque.png" width="180" height="400" alt="Be Fit — Food screen"></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><sub>Jacob&nbsp;Melchior&nbsp;van&nbsp;Herck<br><a href="https://www.sammlung.pinakothek.de/en/artwork/2mxqBy7L8b">Flowers&nbsp;in&nbsp;a&nbsp;Vase&nbsp;with&nbsp;Handles</a></sub></td>
-    <td align="center" valign="top"><sub>Peter&nbsp;Paul&nbsp;Rubens<br><a href="https://www.sammlung.pinakothek.de/en/artwork/0vxon1v42V">Two&nbsp;Satyrs</a></sub></td>
-    <td align="center" valign="top"><sub>Peter&nbsp;Paul&nbsp;Rubens<br><a href="https://www.sammlung.pinakothek.de/en/artwork/ma4dqj6xrO">St&nbsp;Christopher</a></sub></td>
-    <td align="center" valign="top"><sub>Daniel&nbsp;Seghers<br><a href="https://www.sammlung.pinakothek.de/en/artwork/y7GE6904PV">Holy&nbsp;Family&nbsp;with&nbsp;Floral&nbsp;Wreath</a></sub></td>
+    <td width="50%" align="center" valign="top"><sub>Jacob Melchior van Herck<br><a href="https://www.sammlung.pinakothek.de/en/artwork/2mxqBy7L8b">Flowers in a Vase with Handles</a></sub></td>
+    <td width="50%" align="center" valign="top"><sub>Peter Paul Rubens<br><a href="https://www.sammlung.pinakothek.de/en/artwork/0vxon1v42V">Two Satyrs</a></sub></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center">Steps</th>
+    <th width="50%" align="center">Goal</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Steps-Baroque.png" width="180" height="400" alt="Be Fit — Steps screen"></td>
+    <td width="50%" align="center" valign="top"><img src="screenshots_%26_videos/BeFit-Goal-Garden.png" width="180" height="400" alt="Be Fit — Goal screen"></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><sub>Peter Paul Rubens<br><a href="https://www.sammlung.pinakothek.de/en/artwork/ma4dqj6xrO">St Christopher</a></sub></td>
+    <td width="50%" align="center" valign="top"><sub>Daniel Seghers<br><a href="https://www.sammlung.pinakothek.de/en/artwork/y7GE6904PV">Holy Family with Floral Wreath</a></sub></td>
   </tr>
 </table>
 
 ### Video Demo
+
+[**▶ Open or download the demo · MP4 · 8.7 MB**](https://github.com/ntkniazeva/be-fit-showcase/raw/refs/heads/main/screenshots_%26_videos/Be%20Fit.mp4)
+
+If the inline player is unavailable in your app, use the MP4 link above.
 
 <div align="center">
 

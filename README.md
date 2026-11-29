@@ -59,7 +59,7 @@ Keep a meal diary and track the calories you consume and how many calories remai
 Daily target + Walking calories − Calories eaten
 </p>
 
-Enter meals manually or use the optional AI input. AI input connects through your own ChatGPT account, requires an internet connection, and counts toward your Work/Codex usage limits.
+Enter meals manually, or let **ChatGPT estimate calories, ingredients, and portion sizes** from a meal description (typed or dictated with your keyboard) or a photo. Review and edit the estimate before saving. The upcoming camera mode will also let you show your food and tap **Calculate**; Be Fit will automatically select suitable frames for ChatGPT to analyse. AI features use your own ChatGPT account, require an internet connection, and count toward your Work/Codex usage limits.
 
 ## Four Art Themes
 
